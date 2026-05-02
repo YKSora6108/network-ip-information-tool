@@ -14,6 +14,8 @@ This project is suitable for the ITNET205A Network Automation project because it
 - Save results to a JSON report file
 - Provide unit tests for formatting, validation, and file saving
 - Run automated tests using GitHub Actions
+- Export IP information reports to CSV
+- View saved JSON report history
 
 ## Project Structure
 
@@ -82,7 +84,8 @@ You will see a menu:
 
 ```text
 1. Get current public IP information
-2. Exit
+2. View saved report history
+3. Exit
 ```
 
 Choose option `1` to retrieve IP information.
