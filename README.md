@@ -122,3 +122,5 @@ Recommended GitHub workflow:
 3. Open a pull request.
 4. Ask another team member to review.
 5. Merge only when tests pass.
+
+This project uses GitHub branches, pull requests, and automated testing to support collaborative software development.
