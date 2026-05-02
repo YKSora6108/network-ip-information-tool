@@ -40,12 +40,14 @@ Create a Python application that uses a REST API to retrieve public IP and netwo
 | JSON report | Saves result to a JSON file |
 | Unit tests | Tests main functions |
 | GitHub Actions | Runs automated tests on push and pull request |
+| CSV export | Saves IP information reports in CSV format |
+| Report history | Allows users to view previously saved JSON reports |
 
 ## Backlog Features
 
 | Feature | Objective |
 |---|---|
-| CSV export | Allow technicians to save reports in spreadsheet format |
+| CSV export | Completed - allows technicians to save reports in spreadsheet format |
 | Search history | Keep previous lookup records |
 | Ping test | Add simple connectivity testing |
 | DNS lookup | Add basic DNS troubleshooting |
